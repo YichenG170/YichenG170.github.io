@@ -7,17 +7,15 @@ title: Gao Yiming
 position: Ph.D. Student in Artificial Intelligence
 affiliation: Nanyang Technological University
 affiliation_link: https://www.ntu.edu.sg/computing
-email: GAOY0080 (at) e.ntu.edu.sg
-keywords: Gao Yiming, Yiming Gao, NTU, large language models, multimodal AI
+email: GAOY0080@e.ntu.edu.sg
+keywords: Gao Yiming, Yiming Gao, NTU, large language models, multimodal AI, interpretability, reliable AI
 description: Academic homepage of Gao Yiming, Ph.D. student at Nanyang Technological University.
 canonical: null
 
-# Uncomment these only after replacing with your real links.
-google_scholar: null
+google_scholar: https://scholar.google.com/citations?hl=en&user=KEMCRLEAAAAJ
 cv_link: null
-github_link: null
-linkedin: null
-twitter: null
+github_link: https://github.com/YichenG170
+linkedin: https://www.linkedin.com/in/yiming-gao-9b94932b1/
 # google_scholar: https://scholar.google.com/citations?user=YOUR_ID
 # github_link: https://github.com/YOUR_USERNAME
 # cv_link: assets/files/cv.pdf
