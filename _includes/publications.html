@@ -1,0 +1,18 @@
+<h2 id="publications" class="publications-heading">Publications</h2>
+<p><small>* Equal contribution.</small></p>
+<div class="publications"><ol class="bibliography">
+{% for paper in site.data.publications.main %}
+<li><div class="pub-row">
+  <div class="col-sm-3 abbr no-teaser"><abbr class="badge badge-static">{{ paper.conference_short }}</abbr></div>
+  <div class="col-sm-9">
+    <div class="title"><a href="{{ paper.links[0].url }}">{{ paper.title | escape }}</a></div>
+    <div class="author">{{ paper.authors }}</div>
+    <div class="periodical"><em>{{ paper.conference }}</em></div>
+    <div class="links">
+      {% for item in paper.links %}<a href="{{ item.url }}" class="btn btn-sm z-depth-0" target="_blank" rel="noopener">{{ item.label | escape }}</a> {% endfor %}
+      {% if paper.notes %}<strong><i class="notes">{{ paper.notes }}</i></strong>{% endif %}
+    </div>
+  </div>
+</div></li><br>
+{% endfor %}
+</ol></div>

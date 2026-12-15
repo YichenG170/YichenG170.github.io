@@ -1,0 +1,38 @@
+main:
+- title: 'Senses Wide Shut: A Representation-Action Gap in Omnimodal LLMs'
+  authors: Trung Nguyen Quang*, <strong>Yiming Gao*</strong>, Fanyi Pu, Kaichen Zhang,
+    Shuo Sun, Ziwei Liu
+  conference_short: NeurIPS
+  conference: NeurIPS 2026 · Main Track, Poster
+  links:
+  - label: Paper
+    url: https://arxiv.org/abs/2605.13737
+  notes: Co-first author
+- title: 'IFEval-Audio: Benchmarking Instruction-Following Capability in Audio-based
+    Large Language Models'
+  authors: <strong>Yiming Gao</strong>, Bin Wang, Chengwei Wei, Shuo Sun, AiTi Aw
+  conference_short: IJCNLP-AACL
+  conference: IJCNLP-AACL 2025
+  links:
+  - label: Paper
+    url: https://aclanthology.org/2025.ijcnlp-short.11/
+  - label: Code / Data
+    url: https://github.com/AudioLLMs/AudioBench/tree/main/IFEval-Audio
+  notes: First author
+- title: 'Compendia: Automated Visual Storytelling Generation from Online Article
+    Collection'
+  authors: Manusha Karunathilaka, Litian Lei, <strong>Yiming Gao</strong>, Yong Wang,
+    Jiannan Li
+  conference_short: TVCG
+  conference: IEEE Transactions on Visualization and Computer Graphics, 2026
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/TVCG.2026.3663204
+- title: Robust Controllability of Boolean Control Networks via Dynamic Programming
+  authors: Yakun Li, Shuhua Gao, <strong>Yiming Gao</strong>, Jianliang Wu, Jun-E
+    Feng, Cheng Xiang
+  conference_short: TNNLS
+  conference: IEEE Transactions on Neural Networks and Learning Systems, 2025
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/TNNLS.2025.3559207
