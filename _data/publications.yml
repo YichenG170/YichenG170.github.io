@@ -7,7 +7,7 @@ main:
   links:
   - label: Paper
     url: https://arxiv.org/abs/2605.13737
-  notes: Co-first author
+  notes: Co-first author (equal contribution)
 - title: 'IFEval-Audio: Benchmarking Instruction-Following Capability in Audio-based
     Large Language Models'
   authors: <strong>Yiming Gao</strong>, Bin Wang, Chengwei Wei, Shuo Sun, AiTi Aw
